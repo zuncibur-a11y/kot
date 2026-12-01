@@ -144,6 +144,7 @@ nav ul li a:hover {
 
 .glass-btn, nav ul li a {
     display: inline-block; 
+    width: 100%;
     padding: 8px 15px;
     margin-top: 10px;
     
