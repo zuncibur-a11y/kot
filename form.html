@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Форма и Светофор - Вариант 1</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        .form-box {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            display: inline-block;
+        }
+        
+        /* Правильные стили для полей формы */
+        .form-box input[type="text"], 
+        .form-box input[type="password"], 
+        .form-box select {
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .form-box label {
+            display: block;
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Вариант 1 (Форма и Светофор)</h1>
+        <p><a href="index.html" class="glass-btn">← Вернуться на главную</a></p>
+    </header>
+
+    <main style="display: block;">
+        <section>
+            <h3>Задание 7: Форма</h3>
+            
+            <!-- ФОРМА -->
+            <div class="form-box">
+                <form action="#" method="post">
+                    <input type="text" placeholder="Новосибирск">
+                    
+                    <label><input type="radio" name="city" value="omsk"> Омск</label>
+                    <label><input type="radio" name="city" value="nsk" checked> Новосибирск</label>
+                    <label><input type="radio" name="city" value="tomsk"> Томск</label>
+                    
+                    <input type="password" value="123456">
+                    
+                    <select>
+                        <option>Новосибирск</option>
+                        <option>Омск</option>
+                        <option>Томск</option>
+                    </select>
+                    
+                    <button type="submit">Отправить</button>
+                    <button type="reset">Сбросить</button>
+                </form>
+            </div>
+
+            <!-- СВЕТОФОР (Задание 8) -->
+            <h3 style="margin-top: 30px;">Задание 8: Светофор на CSS</h3>
+            <div class="traffic-light">
+                <div class="light red"></div>
+                <div class="light yellow"></div>
+                <div class="light green"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Подвал страницы с формой</p>
+    </footer>
+
+</body>
+</html>

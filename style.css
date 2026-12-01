@@ -1,0 +1,167 @@
+/* --- ОБЩИЕ НАСТРОЙКИ --- */
+body {
+    font-family: Arial, sans-serif;
+    /* Делаем красивый переливающийся градиентный фон */
+    background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh; /* Фон растягивается на весь экран */
+}
+
+/* --- СТРУКТУРА САЙТА (Эффект жидкого стекла) --- */
+header, main, nav, section, aside, footer {
+    /* Полупрозрачный белый фон (последняя цифра 0.25 - это прозрачность) */
+    background: rgba(255, 255, 255, 0.25); 
+    flex-grow: 1;
+    
+    /* САМА МАГИЯ: размытие того, что находится позади блока */
+    backdrop-filter: blur(12px); 
+    -webkit-backdrop-filter: blur(12px); /* Для браузера Safari */
+    
+    /* Тонкая светлая рамка, как блик на стекле */
+    border: 1px solid rgba(255, 255, 255, 0.5); 
+    border-radius: 15px; /* Скругляем углы посильнее */
+    padding: 15px;
+    margin-bottom: 10px;
+    
+    /* Мягкая тень для объема */
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.1); 
+}
+
+/* Сетка для тега main (убираем рамку и фон у самого контейнера, 
+   чтобы рамки не двоились) */
+main {
+    display: flex;
+    gap: 15px;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    margin-bottom: 0;
+}
+
+/* Левая колонка (навигация + секция) */
+.left-column {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* --- НАСТРОЙКА ЦВЕТОВ ТЕКСТА (чтобы читалось на стекле) --- */
+h1, h2, h3 {
+    color: #2c3e50; /* Темно-синий цвет для контраста */
+    margin-top: 0;
+}
+
+/* --- СТИЛИ ДЛЯ СВЕТОФОРА --- */
+.traffic-light {
+    background-color: #333; /* Корпус светофора оставим темным */
+    width: 80px;
+    padding: 10px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.light {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.red { background-color: red; box-shadow: 0 0 10px red; } /* Добавили легкое свечение */
+.yellow { background-color: yellow; box-shadow: 0 0 10px yellow; }
+.green { background-color: #00cc00; box-shadow: 0 0 10px #00cc00; }
+
+/* --- СТИЛИ ДЛЯ ТАБЛИЦЫ --- */
+table {
+    border-collapse: collapse;
+    width: 400px;
+    margin-top: 20px;
+    background: rgba(255, 255, 255, 0.5); /* Таблицу тоже сделаем полупрозрачной */
+    border-radius: 10px;
+    overflow: hidden; /* Чтобы углы таблицы скруглялись */
+}
+
+table, th, td {
+    border: 1px solid rgba(0, 0, 0, 0.2); /* Рамки таблицы сделаем полупрозрачными */
+}
+
+td {
+    height: 50px;
+    text-align: center;
+}
+
+
+
+
+
+/* ЫЫЫЫ */
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+
+}
+
+nav ul li a {
+    display: block;
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    
+    /* ЭФФЕКТ СТЕКЛА */
+    BACKGROUND: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 8px;
+
+    color: #2c3e50;
+    text-decoration: none;
+    font-weight: bold;
+
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: all 0.2s ease;
+
+
+}
+/* ЭФФЕКТ НАЖАТИЯ */
+
+nav ul li a:hover {
+    transform: scale(0.96);
+    background: rgba(255, 255, 255, 0.5);
+    border-color: rgba(255, 255, 255, 0.8);
+
+    box-shadow: inset 0 3px 8px rgba(0, 0, 0, 0.1)
+
+}
+
+.glass-btn {
+    display: inline-block; /* Чтобы кнопка была по размеру текста, а не на весь экран */
+    padding: 8px 15px;
+    margin-top: 10px;
+    background: rgba(255, 255, 255, 0.2); 
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 8px; 
+    color: #2c3e50; 
+    text-decoration: none; 
+    font-weight: bold; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); 
+    transition: all 0.2s ease; 
+}
+
+/* Эффект при наведении для этой кнопки */
+.glass-btn:hover {
+    transform: scale(0.96); 
+    background: rgba(255, 255, 255, 0.5); 
+    border-color: rgba(255, 255, 255, 0.8); 
+    box-shadow: inset 0 3px 8px rgba(0, 0, 0, 0.1); 
+}

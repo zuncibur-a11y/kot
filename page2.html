@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Страница 2 - Список и Таблица</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Страница 2</h1>
+        <p><a href="index.html" class="glass-btn">← Вернуться на главную</a></p>
+    </header>
+
+    <main style="display: block;">
+        <section>
+            <h2>Список (Вариант 1)</h2>
+            <!-- Вложенный список -->
+            <ul type="circle">
+                <li>Зима
+                    <ul>
+                        <li>Декабрь</li>
+                        <li>Январь</li>
+                        <li>Февраль</li>
+                    </ul>
+                </li>
+                <li>Весна</li>
+                <li>Лето</li>
+                <li>Осень</li>
+            </ul>
+
+            <hr>
+
+            <h2>Таблица (Вариант 1)</h2>
+            <table>
+                <!-- 1-я строка: 5 обычных ячеек -->
+                <tr>
+                    <td></td><td></td><td></td><td></td><td></td>
+                </tr>
+                <!-- 2-я строка: 4 ячейки, вторая объединяет 2 колонки (colspan="2") -->
+                <tr>
+                    <td></td>
+                    <td colspan="2"></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <!-- 3-я строка: 4 ячейки, последняя объединяет 2 колонки -->
+                <tr>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td colspan="2"></td>
+                </tr>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>Подвал страницы 2</p>
+    </footer>
+
+</body>
+</html>
