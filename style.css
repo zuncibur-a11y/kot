@@ -142,12 +142,31 @@ nav ul li a:hover {
 
 }
 
-.glass-btn, nav ul li a {
+.glass-btn {
     display: inline-block; 
-    width: 100%;
     padding: 8px 15px;
     margin-top: 10px;
+    background: rgba(255, 255, 255, 0.2); 
+    backdrop-filter: blur(3px); 
+    -webkit-backdrop-filter: blur(3px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 8px; 
+    color: #2c3e50; 
+    text-decoration: none; 
+    font-weight: bold; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); 
+    transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+    will-change: transform;
+}
+
+/* --- КНОПКИ ТОЛЬКО В МЕНЮ (на главной) --- */
+nav ul li a {
+    display: inline-block; /* Кнопка не растягивается на весь экран */
+    width: 220px; /* ЗАДАЕМ ОДИНАКОВУЮ ШИРИНУ ДЛЯ ВСЕХ КНОПОК */
+    box-sizing: border-box; /* Чтобы отступы не ломали ширину */
     
+    padding: 10px 15px; 
+    margin-bottom: 8px; 
     
     background: rgba(255, 255, 255, 0.2); 
     backdrop-filter: blur(3px); 
@@ -158,15 +177,13 @@ nav ul li a:hover {
     text-decoration: none; 
     font-weight: bold; 
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); 
-    
-    
     transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+    will-change: transform;
     
-    
-    will-change: transform; 
+    text-align: center; /* Текст по центру кнопки */
 }
 
-
+/* --- ЭФФЕКТ НАВЕДЕНИЯ (работает для всех кнопок) --- */
 .glass-btn:hover, nav ul li a:hover {
     transform: scale(0.96); 
     background: rgba(255, 255, 255, 0.5); 
